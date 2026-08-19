@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f2eb" />
+  <meta name="description" content="Wedding invitation" />
+  <title>Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked">
+  <div id="progress" aria-hidden="true"></div>
+
+  <section id="cover" class="cover" aria-label="Invitation cover">
+    <div class="cover-photo"></div>
+    <div class="cover-shade"></div>
+    <div class="cover-content">
+      <p class="eyebrow" id="cover-label">Wedding Invitation</p>
+      <h1><span id="cover-name-1">Amelia</span><i>&</i><span id="cover-name-2">Julian</span></h1>
+      <p class="cover-date" id="cover-date">12 · 06 · 2027</p>
+      <div class="guest-card">
+        <span>For</span>
+        <strong id="guest-name">Our Dear Guest</strong>
+      </div>
+      <button class="btn btn-light" id="open-invite">Open Invitation <span>↓</span></button>
+    </div>
+  </section>
+
+  <main id="main" aria-hidden="true">
+    <section class="hero section-dark">
+      <div class="hero-image reveal"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow" id="hero-kicker"></p>
+        <h2 class="display"><span id="hero-name-1"></span> <i>&</i> <span id="hero-name-2"></span></h2>
+        <p class="date-line" id="hero-date"></p>
+        <p class="lead" id="intro-quote"></p>
+      </div>
+    </section>
+
+    <section class="section paper intro center">
+      <div class="ornament">✦</div>
+      <p class="eyebrow">We are getting married</p>
+      <h2 class="display small" id="intro-couple"></h2>
+      <p class="measure" id="intro-text"></p>
+      <div class="couple-grid">
+        <article class="person-card reveal">
+          <div class="portrait portrait-one"></div>
+          <h3 id="p1-full"></h3><p id="p1-parents"></p><a id="p1-instagram" target="_blank" rel="noreferrer">Instagram ↗</a>
+        </article>
+        <div class="ampersand">&</div>
+        <article class="person-card reveal">
+          <div class="portrait portrait-two"></div>
+          <h3 id="p2-full"></h3><p id="p2-parents"></p><a id="p2-instagram" target="_blank" rel="noreferrer">Instagram ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section countdown-wrap">
+      <p class="eyebrow">Counting down to forever</p>
+      <div class="countdown" aria-label="Countdown to wedding">
+        <div><strong id="days">000</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
+    </section>
+
+    <section id="events" class="section paper">
+      <header class="section-header center"><p class="eyebrow">Save the date</p><h2 class="display">The Celebration</h2></header>
+      <div id="event-list" class="event-list"></div>
+      <div id="livestream-wrap" class="center livestream"><a id="livestream" class="text-link" target="_blank" rel="noreferrer">Watch the Livestream ↗</a></div>
+    </section>
+
+    <section class="section story-section section-dark">
+      <header class="section-header center"><p class="eyebrow">How we got here</p><h2 class="display">Our Story</h2></header>
+      <div id="story-list" class="story-list"></div>
+    </section>
+
+    <section id="gallery" class="section paper gallery-section">
+      <header class="section-header center"><p class="eyebrow">A few favorite moments</p><h2 class="display">Gallery</h2></header>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+
+    <section id="rsvp" class="section rsvp-section">
+      <div class="rsvp-panel reveal">
+        <p class="eyebrow">Kindly reply</p><h2 class="display">RSVP</h2>
+        <p>Please let us know whether you can celebrate with us.</p>
+        <form id="rsvp-form">
+          <label>Name<input id="rsvp-name" name="name" required autocomplete="name"></label>
+          <label>Email<input id="rsvp-email" name="email" type="email" required autocomplete="email"></label>
+          <fieldset><legend>Will you attend?</legend><div class="radio-row"><label><input type="radio" name="attendance" value="Attending" required> Joyfully accepts</label><label><input type="radio" name="attendance" value="Not attending"> Regretfully declines</label></div></fieldset>
+          <label>Number of guests<select id="rsvp-guests" name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+          <label>Message / dietary notes<textarea id="rsvp-note" name="note" rows="4"></textarea></label>
+          <button class="btn" type="submit">Send RSVP</button>
+          <p id="rsvp-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="gifts" class="section paper center">
+      <p class="eyebrow">With love</p><h2 class="display">Gifts</h2><p id="gift-intro" class="measure"></p>
+      <div id="gift-accounts" class="gift-grid"></div>
+      <a id="registry-link" class="btn btn-outline" target="_blank" rel="noreferrer">View Gift Registry</a>
+    </section>
+
+    <section id="wishes" class="section wishes-section section-dark">
+      <header class="section-header center"><p class="eyebrow">Leave a little love</p><h2 class="display">Wishes</h2></header>
+      <form id="wish-form" class="wish-form">
+        <input id="wish-name" required placeholder="Your name" aria-label="Your name">
+        <textarea id="wish-message" required rows="3" placeholder="Write a message for the couple" aria-label="Message"></textarea>
+        <button class="btn btn-light" type="submit">Send Wish</button>
+      </form>
+      <div id="wish-list" class="wish-list"></div>
+    </section>
+
+    <section class="closing center">
+      <div class="closing-photo"></div>
+      <div class="closing-overlay"></div>
+      <div class="closing-copy reveal"><p class="eyebrow">With all our love</p><h2 class="display" id="closing-names"></h2><p id="closing-text"></p><p id="hashtag" class="hashtag"></p><button id="share-btn" class="btn btn-light">Share Invitation</button></div>
+    </section>
+  </main>
+
+  <div class="floating-controls" aria-label="Page controls">
+    <button id="music-btn" title="Toggle music" aria-label="Toggle ambient music">♪</button>
+    <a href="#rsvp" id="rsvp-float" title="RSVP" aria-label="Jump to RSVP">✓</a>
+  </div>
+
+  <dialog id="lightbox"><button id="lightbox-close" aria-label="Close">×</button><img id="lightbox-img" alt="Gallery photo enlarged"></dialog>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
