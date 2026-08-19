@@ -41,7 +41,7 @@ window.WEDDING_CONFIG = {
   ],
   gallery: [
     "foto_undangan/RFQ_0033.jpg", "foto_undangan/RFQ_0093-2.jpg", "foto_undangan/RFQ_0493.jpg", "foto_undangan/RFQ_0540-2.jpg",
-    "foto_undangan/RFQ_1032.jpg", "foto_undangan/RFQ_1112.jpg", "foto_undangan/RFQ_0269.jpg", "foto_undangan/RFQ_0154.jpg", "foto_undangan/RFQ_0955.jpg"
+    "foto_undangan/RFQ_1032.jpg", "foto_undangan/RFQ_1112.jpg", "foto_undangan/RFQ_0269.JPG", "foto_undangan/RFQ_0154.JPG", "foto_undangan/RFQ_0955.JPG"
   ],
   gifts: {
     intro: "Your presence is the greatest gift. If you would still like to mark the occasion, you may use one of the options below.",
